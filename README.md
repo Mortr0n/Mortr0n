@@ -53,6 +53,16 @@ A dog training API built in Go. A personal project that brings together two thin
 
 Australian Shepherds, 3D printing, painting Warhammer miniatures, and volunteering with robotics and programming programs for kids.
 
+<details>
+<summary>🎙️ Away from the keyboard. Still not quiet. (240,474 words dictated.)</summary>
+
+<p><img src="./assets/wispr-flow-highlights.png" width="450" alt="Wispr Flow highlights: 240,474 words dictated at an average of 199 words per minute"></p>
+
+<p>My other contribution graph:</p>
+
+<p><img src="./assets/wispr-flow-activity.png" width="450" alt="Wispr Flow dictation activity heatmap"></p>
+</details>
+
 ---
 
 <h3 align="center">Always something to learn. Always something to build.</h3>
